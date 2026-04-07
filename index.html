@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Reading List</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>📚 Reading List Manager</h1>
+
+    <button onclick="showPage('home')">Home</button>
+    <button onclick="showPage('add')">Add Book</button>
+    <button onclick="showPage('list')">List</button>
+
+    <div id="home">
+      <h2>Welcome!</h2>
+    </div>
+
+    <div id="add" style="display: none">
+      <input id="title" placeholder="Title" />
+      <input id="author" placeholder="Author" />
+      <button onclick="addBook()">Add</button>
+    </div>
+
+    <div id="list" style="display: none">
+      <div id="bookList"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
